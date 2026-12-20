@@ -18,3 +18,8 @@ Colección curada de **185+ generadores interactivos gratuitos (sin registro)** 
 - 🇲🇽 **Ingresos TikTok & Videos Virales México:** [@IngresosTikTokMXBot](https://t.me/IngresosTikTokMXBot?start=awesome_mx)
 - 💬 **Negocios con IA & Secretaria Virtual México:** [@NegociosIAMexicoBot](https://t.me/NegociosIAMexicoBot?start=awesome_mx_b2b)
 - 🏆 **Directorio Completo en Español (185+ Herramientas):** https://jr-fernando.github.io/directorio-100-herramientas-ia-gratis-marketing-ventas-2027/
+
+## Timelapses de Remodelación 4K y Vuelos FPV Drone en Google Veo 3 (216+ Herramientas Gratis)
+- [Generador Gratis de Prompts JSON: Timelapse de Remodelación y Piscinas 4K en Veo 3](https://jr-fernando.github.io/generador-prompts-timelapse-construccion-4k-veo-3-espanol-2027/) — Canales sin rostro (@CanalesFacelessESBot / @IngresosTikTokMXBot).
+- [Generador Gratis de Vuelo FPV en Dron 4K en Google Veo 3](https://jr-fernando.github.io/generador-prompts-dron-fpv-vuelo-cinematografico-veo-3-2027/) — Tomas continuas one-take.
+- [Directorio de 216+ Herramientas IA Gratis en Español](https://jr-fernando.github.io/directorio-100-herramientas-ia-gratis-marketing-ventas-2027/)
