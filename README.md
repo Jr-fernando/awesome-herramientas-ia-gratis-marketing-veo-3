@@ -25,3 +25,5 @@ Colección curada de **185+ generadores interactivos gratuitos (sin registro)** 
 - [Directorio de 216+ Herramientas IA Gratis en Español](https://jr-fernando.github.io/directorio-100-herramientas-ia-gratis-marketing-ventas-2027/)
 
 - [Generador Gratis de Prompts JSON: Obreros en Miniatura Tilt-Shift 4K en Google Veo 3](https://jr-fernando.github.io/generador-prompts-miniatura-tilt-shift-4k-veo-3-espanol-2027/) — Dioramas macro virales (`@CanalesFacelessESBot`).
+
+- [Generador Gratis de Prompts JSON: Comerciales Unboxing Mágico Explosivo 4K en Veo 3](https://jr-fernando.github.io/generador-prompts-unboxing-magico-4k-veo-3-espanol-2027/) — Anuncios 4K para e-commerce y TikTok Shop (`@CanalesFacelessESBot`).
