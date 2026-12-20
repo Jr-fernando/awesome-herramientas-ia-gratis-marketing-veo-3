@@ -1,2 +1,20 @@
-# awesome-herramientas-ia-gratis-marketing-veo-3
-Awesome Herramientas Gratis de IA en Español: Prompts JSON Google Veo 3, Google Maps Local, Canales Sin Rostro y Bots 24/7 (2027)
+# Awesome Herramientas Gratis de IA en Español: Google Veo 3 & Marketing Local (2027) [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+Colección curada de **185+ generadores interactivos gratuitos (sin registro)** para creadores de contenido, agencias de IA, afiliados y comercios locales en **México, España y Latinoamérica**.
+
+---
+
+## 🎬 Generadores Gratis de Prompts JSON para Google Veo 3 (Voz Nativa en Español)
+- 🎙️ **[Podcast Viral de Bebés y Mascotas Hablando Español](https://jr-fernando.github.io/generador-prompts-podcast-ia-bebes-mascotas-veo-3-espanol-2027/)**
+- 🦫 **[Vlog de Capibara, Gato y Perro con Selfie en Español](https://jr-fernando.github.io/generador-prompts-vlog-capibara-perro-hablando-veo-3-espanol/)**
+- 🎤 **[Entrevistas Callejeras con Micrófono en Español](https://jr-fernando.github.io/generador-prompts-entrevista-callejera-espanol-veo-3-2027/)**
+- 📺 **[Noticiero Urgente y Presentador de TV en Vivo](https://jr-fernando.github.io/generador-prompts-noticiero-tv-espanol-google-veo-3-2027/)**
+- 💎 **[Videos ASMR Corte de Frutas de Cristal 4K 60fps](https://jr-fernando.github.io/generador-prompts-asmr-corte-frutas-cristal-veo-3-espanol-2027/)**
+- 🏛️ **[POV en 1ª Persona 'Viaje en el Tiempo' (Tenochtitlán / Roma)](https://jr-fernando.github.io/generador-prompts-pov-viaje-en-el-tiempo-veo-3-espanol-2027/)**
+- 🛍️ **[Comerciales 4K de Productos en Google Veo 3](https://jr-fernando.github.io/generador-comerciales-productos-4k-google-veo-3-espanol-2027/)**
+
+## 🤖 Bots Oficiales 24/7 en Telegram (España & México)
+- 🇪🇸 **Canales Sin Rostro & Prompts IA España:** [@CanalesFacelessESBot](https://t.me/CanalesFacelessESBot?start=awesome_es)
+- 🇲🇽 **Ingresos TikTok & Videos Virales México:** [@IngresosTikTokMXBot](https://t.me/IngresosTikTokMXBot?start=awesome_mx)
+- 💬 **Negocios con IA & Secretaria Virtual México:** [@NegociosIAMexicoBot](https://t.me/NegociosIAMexicoBot?start=awesome_mx_b2b)
+- 🏆 **Directorio Completo en Español (185+ Herramientas):** https://jr-fernando.github.io/directorio-100-herramientas-ia-gratis-marketing-ventas-2027/
