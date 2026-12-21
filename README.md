@@ -29,3 +29,5 @@ Colección curada de **185+ generadores interactivos gratuitos (sin registro)** 
 - [Generador Gratis de Prompts JSON: Comerciales Unboxing Mágico Explosivo 4K en Veo 3](https://jr-fernando.github.io/generador-prompts-unboxing-magico-4k-veo-3-espanol-2027/) — Anuncios 4K para e-commerce y TikTok Shop (`@CanalesFacelessESBot`).
 
 - [Generador Gratis de Prompts JSON: Comerciales Gastronómicos Macro 4K para Restaurantes en Veo 3](https://jr-fernando.github.io/generador-comerciales-gastronomicos-restaurantes-veo-3-2027/) — Anuncios 120fps para restaurantes y delivery (`@CanalesFacelessESBot`).
+
+- [Generador Gratis de Storyboard de 3 Escenas (24s Continuos) en JSON 4K para Google Veo 3](https://jr-fernando.github.io/generador-storyboard-3-escenas-4k-google-veo-3-espanol-2027/) — Consistencia total entre escenas (`@CanalesFacelessESBot`).
